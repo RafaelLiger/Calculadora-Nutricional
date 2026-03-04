@@ -224,7 +224,7 @@ header .back{ margin-left:auto; background:var(--accent-2); color:var(--surface)
 }
 
 @media (max-width:480px){
-    /* Removido padding-top global; header flex já fornece espaçamento consistente. */
+    /* Removido padding-top global; header flex já fornece espaçamento consistente */
 }
 
 /* Ajuste do topo agora sem imagem grande */
